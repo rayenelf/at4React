@@ -1,0 +1,36 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "Conférence React",
+      "date": "2026-03-15",
+      "location": "Paris",
+      "description": "Une conférence sur les dernières fonctionnalités de React",
+      "image": "https://picsum.photos/id/1/400/300"
+    },
+    {
+      "id": "2",
+      "title": "Workshop Node.js",
+      "date": "2026-03-20",
+      "location": "Lyon",
+      "description": "Atelier pratique sur Node.js et Express",
+      "image": "https://picsum.photos/id/2/400/300"
+    },
+    {
+      "id": "3",
+      "title": "Meetup JavaScript",
+      "date": "2026-04-01",
+      "location": "Marseille",
+      "description": "Rencontre mensuelle des développeurs JavaScript",
+      "image": "https://picsum.photos/id/3/400/300"
+    },
+    {
+      "id": "4",
+      "title": "Formation TypeScript",
+      "date": "2026-04-10",
+      "location": "Toulouse",
+      "description": "Formation intensive sur TypeScript",
+      "image": "https://picsum.photos/id/4/400/300"
+    }
+  ]
+}
